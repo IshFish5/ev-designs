@@ -1,39 +1,32 @@
-<img src="assets/banner.svg" alt="EV Designs: electric vehicle designs and progress" width="100%">
+<img src="assets/banner.svg" alt="EV Designs: Science Olympiad electric vehicle" width="100%">
 
 <p align="center">
-  <a href="designs/"><b>Designs</b></a> &nbsp;•&nbsp;
-  <a href="progress/README.md"><b>Progress log</b></a> &nbsp;•&nbsp;
-  <a href="../../issues"><b>Questions and ideas</b></a>
+  <a href="designs/car-body/"><b>Car body</b></a> &nbsp;•&nbsp;
+  <a href="designs/circuit-board/"><b>Circuit board</b></a> &nbsp;•&nbsp;
+  <a href="designs/bottle-pusher/"><b>Bottle pusher</b></a> &nbsp;•&nbsp;
+  <a href="progress/README.md"><b>Progress log</b></a>
 </p>
 
-Hi! This is where I share my electric vehicle designs and my progress as I work on them.
+Hi! This is where we share our Science Olympiad electric vehicle: the car body, the circuit board that runs it, and our progress along the way.
 
-## 🚗 Designs
+## <img src="assets/headings/designs.svg" alt="Designs" height="40">
 
-*The first design is coming soon.*
+<a href="designs/car-body/"><img src="designs/car-body/body-v7.png" alt="Car body version 7, with bat-style tail fins" width="100%"></a>
 
-<!-- GALLERY: when you have designs to show, delete the "coming soon" line above,
-move this table out of the comment, and change the names and picture paths.
-
-| City car | Sports car |
+| Circuit board | Bottle pusher |
 | :---: | :---: |
-| [![City car](designs/city-car/picture.png)](designs/city-car/) | [![Sports car](designs/sports-car/picture.png)](designs/sports-car/) |
-| Idea | In progress |
+| <a href="designs/circuit-board/"><img src="designs/circuit-board/board.png" alt="Our circuit board" width="400"></a> | <a href="designs/bottle-pusher/"><img src="designs/bottle-pusher/pusher.png" alt="Bottle pusher" width="400"></a> |
+| Custom motor control board, made in KiCad | Attachment for pushing the bottle |
 
--->
-
-## 🔧 Progress
-
-See the [progress log](progress/README.md) for what I've been working on.
-
-## 📁 Finding your way around
+## <img src="assets/headings/explore.svg" alt="Explore" height="40">
 
 | Folder | What's in it |
 | --- | --- |
-| [`designs`](designs/) | One folder per design: sketches, renders, CAD files and notes |
+| [`designs/car-body`](designs/car-body/) | CAD files for body versions 3 to 7 |
+| [`designs/circuit-board`](designs/circuit-board/) | KiCad project, plus older versions |
+| [`designs/bottle-pusher`](designs/bottle-pusher/) | 3D models of the bottle pusher |
 | [`progress`](progress/) | Dated updates, newest first |
-| [`assets`](assets/) | Pictures used on this page |
 
-## 💬 Feedback
+## <img src="assets/headings/feedback.svg" alt="Feedback" height="40">
 
-Have a question or an idea? [Open an issue](../../issues) and tell me about it.
+Have a question or an idea? [Open an issue](../../issues) and tell us about it.
