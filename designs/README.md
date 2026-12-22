@@ -1,28 +1,9 @@
-# Designs
+## <img src="../assets/headings/designs.svg" alt="Designs" height="40">
 
-Each design gets its own folder, with a `README.md` that introduces it.
+| Design | What it is |
+| --- | --- |
+| [Car body](car-body/) | The main body of the car |
+| [Circuit board](circuit-board/) | The custom board that runs the car |
+| [Bottle pusher](bottle-pusher/) | The attachment that pushes the bottle |
 
-To start a new one, copy this into `designs/your-design-name/README.md`:
-
-```markdown
-# Design name
-
-**Status:** idea / in progress / finished
-
-![Main picture](picture.png)
-
-## The idea
-
-What is it, and what is it for?
-
-## Specs
-
-- Motor:
-- Battery:
-- Range:
-- Weight:
-
-## What's next
-
-- [ ] First thing to do
-```
+<!-- To add a design: make a new folder here with its files, a picture and a README.md. -->
