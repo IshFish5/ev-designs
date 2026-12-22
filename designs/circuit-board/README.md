@@ -2,7 +2,7 @@
 
 ![Top of the circuit board](board.png)
 
-A custom 4-layer board, 100 mm by 40 mm, designed in KiCad. The latest version is **OurExtendedVehicleBeatopia**.
+A custom 4-layer board, 100 mm by 40 mm, designed in KiCad. The latest version is **OurExtendedVehicleSpaceCadet**.
 
 ## <img src="../../assets/headings/main-parts.svg" alt="Main parts" height="40">
 
