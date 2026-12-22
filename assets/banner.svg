@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="EV Designs: a blueprint-style drawing of an electric car">
+  <defs>
+    <pattern id="small" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+    </pattern>
+    <pattern id="large" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M100 0H0V100" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="360" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="360" fill="#123a63"/>
+    <rect width="1280" height="360" fill="url(#small)"/>
+    <rect width="1280" height="360" fill="url(#large)"/>
+  </g>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#ffffff">
+    <text x="70" y="182" font-size="84" font-weight="700" letter-spacing="-2">EV Designs</text>
+    <text x="74" y="228" font-size="26" fill="#bcd6ee">Electric vehicle designs and progress</text>
+  </g>
+
+  <!-- Car, facing right -->
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#ffffff" fill-opacity=".06" d="M686 252L652 248C640 246 636 232 638 214C640 192 650 182 672 176C720 140 790 112 870 110C940 109 985 130 1030 164C1090 170 1150 182 1172 204C1182 216 1182 236 1174 248L1134 252A49 49 0 0 0 1036 252L784 252A49 49 0 0 0 686 252Z"/>
+    <g stroke-width="2">
+      <path d="M722 172C765 144 815 128 862 127V172Z"/>
+      <path d="M876 127C925 127 965 144 1002 172H876Z"/>
+      <path d="M869 172V216M890 188H914M1142 196L1168 208M640 206H660"/>
+    </g>
+    <circle cx="735" cy="252" r="39"/>
+    <circle cx="1085" cy="252" r="39"/>
+    <g stroke-width="2">
+      <circle cx="735" cy="252" r="25"/>
+      <circle cx="1085" cy="252" r="25"/>
+    </g>
+  </g>
+
+  <!-- Battery pack and drive unit -->
+  <g stroke="#5ff0b0" stroke-width="2.5" fill="#5ff0b0" fill-opacity=".22" stroke-linejoin="round">
+    <rect x="802" y="222" width="216" height="20" rx="3"/>
+    <path d="M838 222V242M874 222V242M910 222V242M946 222V242M982 222V242" fill="none"/>
+    <path d="M802 232H760" fill="none"/>
+    <circle cx="735" cy="252" r="9"/>
+  </g>
+
+  <!-- Drafting lines -->
+  <g stroke="#bcd6ee" stroke-width="1.5" fill="none">
+    <path d="M610 291H1210" stroke-opacity=".7"/>
+    <path d="M735 300V328M1085 300V328M735 318H1085"/>
+    <path d="M745 313L735 318L745 323M1075 313L1085 318L1075 323"/>
+    <path d="M870 82V104M850 104H890" stroke-opacity=".5"/>
+  </g>
+</svg>
